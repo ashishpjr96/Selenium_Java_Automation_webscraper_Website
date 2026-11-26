@@ -1,0 +1,5 @@
+package BookMyShowProject.bookmyshow.seleniumProject.PageObjects;
+
+public class FerrariPage {
+
+}

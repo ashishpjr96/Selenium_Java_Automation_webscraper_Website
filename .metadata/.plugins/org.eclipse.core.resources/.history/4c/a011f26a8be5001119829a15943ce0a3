@@ -1,0 +1,30 @@
+package BookMyShowProject.bookmyshow.seleniumProject;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+public class StandalineTest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+			WebDriver driver=new ChromeDriver();
+			driver.manage().window().maximize();
+			driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5, 0));
+			driver.get("https://webscraper.io/test-sites/pagination");
+			String title =driver.getTitle();
+			Assert.assertEquals(title, "Test site with pagination links | Web Scraper Test Sites");
+			 // note  xpath ->//a[normalize-space()='Movies']
+			
+	String WarningMessage=driver.findElement(By.xpath("//*[@class='alert alert-warning mt-0 mb-4']")).getText();
+		
+			
+Assert.assertTrue(WarningMessage.contains("This is a demo website"),"Expected text was not found in the message");
+
+driver.findElement(By.linkText("Ferrari")).click();
+		}
+
+	}
+
+

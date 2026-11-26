@@ -1,0 +1,9 @@
+package BookMyShowProject.bookmyshow.seleniumProject.AbstractComponents;
+
+import org.openqa.selenium.WebDriver;
+
+public class AbstractComponents {
+
+	
+	WebDriver driver;
+}

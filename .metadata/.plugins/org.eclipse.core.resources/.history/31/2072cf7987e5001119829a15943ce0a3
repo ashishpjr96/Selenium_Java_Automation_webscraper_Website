@@ -1,0 +1,13 @@
+package BookMyShowProject.bookmyshow.seleniumProject;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class StandaloneTest {
+
+	
+	
+	WebDriver driver=new ChromeDriver();
+	driver.get("https://in.bookmyshow.com/explore/home/bengaluru");
+	
+}

@@ -1,0 +1,13 @@
+package BookMyShowProject.bookmyshow.seleniumProject;
+
+import org.testng.annotations.Test;
+
+public class SomkeTest {
+
+	
+	@Test
+	public void sampleTest()
+	{
+		
+	}
+}
