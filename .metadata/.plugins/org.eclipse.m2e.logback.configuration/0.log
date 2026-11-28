@@ -498,3 +498,10 @@
 2026-11-26 21:49:16,218 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\test\resources
 2026-11-26 21:50:23,425 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\main\resources
 2026-11-26 21:50:23,427 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\test\resources
+2026-11-28 11:57:23,006 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-11-28 12:07:30,582 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\main\resources
+2026-11-28 12:07:30,627 [Worker-18: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\test\resources
+2026-11-28 12:07:41,463 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\main\resources
+2026-11-28 12:07:41,464 [Worker-19: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\test\resources
+2026-11-28 12:07:47,767 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\main\resources
+2026-11-28 12:07:47,769 [Worker-20: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\BookMyShowProject-Selenium_java\bookmyshow.selenium\src\test\resources

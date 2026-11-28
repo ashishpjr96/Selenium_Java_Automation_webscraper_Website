@@ -3,7 +3,8 @@
 <suite name="Suite">
   <test thread-count="5" name="SmokeTest">
     <classes>
-      <class name="BookMyShowProject.bookmyshow.seleniumProject.SmokeTest"/>
+      <class name="BookMyShowProject.bookmyshow.seleniumProject.SmokeTest">
+      </class>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
