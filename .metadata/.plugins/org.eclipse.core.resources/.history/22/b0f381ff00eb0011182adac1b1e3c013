@@ -1,0 +1,36 @@
+package BookMyShowProject.bookmyshow.seleniumProject.PageObjects;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import BookMyShowProject.bookmyshow.seleniumProject.AbstractComponents.AbstractComponents;
+
+public class LearnPage extends AbstractComponents{
+
+	WebDriver driver;
+	
+	public LearnPage(WebDriver driver)
+	{
+		super(driver);
+		this.driver=driver;
+		PageFactory.initElements(driver, this);
+		
+	}
+	
+@FindBy(xpath="(//li[@class='nav-item dropdown'])[2]")
+WebElement learnDropDown;
+
+@FindBy(css="li[class='nav-item dropdown'] li:nth-child(6)")
+WebElement forumSelection;
+
+
+public void selectForum()
+{
+	learnDropDown.click();
+	forumSelection.click();
+}
+
+	
+}

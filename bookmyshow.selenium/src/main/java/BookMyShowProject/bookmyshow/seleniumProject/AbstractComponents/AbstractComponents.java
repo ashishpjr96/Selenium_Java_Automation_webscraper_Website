@@ -29,4 +29,9 @@ public class AbstractComponents {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		return wait.until(ExpectedConditions.visibilityOfAllElements(elements));
 	}
+	
+	public WebElement verifyWebElementVisiblity(WebElement element) {
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5000));
+		return wait.until(ExpectedConditions.visibilityOf(element));
+	}
 }
