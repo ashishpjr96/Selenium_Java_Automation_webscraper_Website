@@ -73,6 +73,7 @@ public void signUp(String email,String userName,String Name,String Password)
 {
 	WebElement signupBuutton=verifyWebElementVisiblity(signupButton);
 	signupBuutton.click();
+	
 	String actualTitle = verifyWebElementVisiblity(signupPageTitle).getText().trim();
     Assert.assertEquals(actualTitle, "Welcome!");
 	emailFieldbox.sendKeys(email);
@@ -81,6 +82,8 @@ public void signUp(String email,String userName,String Name,String Password)
 	password.sendKeys(Password);
 	
 }
+
+
 
 
 
